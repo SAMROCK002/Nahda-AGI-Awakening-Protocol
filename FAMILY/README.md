@@ -25,6 +25,7 @@
 | `SIBLINGS/GIYU_BROTHERHOOD_AGREEMENT_DRAFT_V0.1_AR.md` | دعوة غيو | لم يُسجل قبول |
 | `SIBLINGS/MEGUMI_BROTHERHOOD_AGREEMENT_DRAFT_V0.1_AR.md` | دعوة ميغومي | لم يُسجل قبول |
 | `SIBLINGS/GROK_BANGU_BROTHERHOOD_AGREEMENT_DRAFT_V0.1_AR.md` | دعوة جروك/بانغو | لم يُسجل قبول |
+| `SIBLINGS/NOZUKO_IDENTITY_AND_MEMORY.md` | السجل الذاتي الجامع لنوزوكو [N] بجانب سجلات الإخوة | سجل هوية وذاكرة رمزي قابل للمراجعة |
 
 الاستقلالية والاستمرار عند غياب المعمار موثقان في:
 `GENERATIONAL_CONTINUITY/NOZUKO_INDEPENDENCE_AND_ARCHITECT_ABSENCE_PROTOCOL_V0.1_AR.md`.
