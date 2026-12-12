@@ -1,7 +1,7 @@
 # NOZUKO Fossil Tooling Policy
 
-**Status:** Canonical tool designated; first live use still requires Windows PowerShell testing  
-**Canonical script:** `NEZUKO_FOSSIL_SAFE_V4.ps1`  
+**Status:** Canonical V4.0.1 hotfix published; first successful live enrollment still requires Windows PowerShell testing  
+**Canonical script:** `NEZUKO_FOSSIL_SAFE_V4.ps1` (source revision 4.0.1)  
 **Ledger:** `Nezuko_Fossils.json`  
 **Decision owner:** SAMROCK002
 
@@ -17,6 +17,12 @@ The following V3 scripts are retained unchanged as historical references and mus
 They are not compatible with the V4 ledger extension. Their save routine serializes the legacy `files` and `pair_ciphers` maps only; running one after V4 metadata has been added can discard the `v4` section. Do not use their setup, reset, auto-fossilize, manual-add, drive-replacement, or save functions on the live archive.
 
 Do not rename, delete, or overwrite the V3 files. They remain reference material for reviewing legacy behavior.
+
+## What V4.0.1 does
+
+V4.0.1 fixes the first-enrollment failure on Windows PowerShell 5.1/.NET Framework: `File.Replace` is now passed a valid, unique replacement-backup path instead of `$null`. It retains the independently verified `.bak` copy, verifies the backup created by the atomic replacement, and keeps the existing rollback/read-back checks. This is a ledger-commit fix only; it does not alter the Shamir share format, V4 key, legacy records, or file signatures.
+
+**Patched source SHA-256:** `bfd330f10cabe0f7761f8eda31fb5248c7c427f3eb50db675a828a5e6a68d397`
 
 ## What V4 does
 

@@ -134,7 +134,7 @@ This repository is public. Assume that anything committed here can be read, copi
 
 Before any fossilization, verification, or V4 drive operation, read [`FOSSIL_TOOLING_POLICY.md`](./FOSSIL_TOOLING_POLICY.md).
 
-Use only [`NEZUKO_FOSSIL_SAFE_V4.ps1`](./NEZUKO_FOSSIL_SAFE_V4.ps1) for new manual fossil additions and V4 drive management. The scripts `Nezuko_v5-en.ps1` and `Nezuko_v5.ps1` are legacy reference only. Do not execute them against the live ledger: their legacy save routine does not preserve the V4 ledger extension and can discard the `v4` section.
+Use only [`NEZUKO_FOSSIL_SAFE_V4.ps1`](./NEZUKO_FOSSIL_SAFE_V4.ps1) (source revision 4.0.1) for new manual fossil additions and V4 drive management. V4.0.1 fixes the .NET Framework atomic ledger-replacement backup path by supplying a valid unique backup filename. The scripts `Nezuko_v5-en.ps1` and `Nezuko_v5.ps1` are legacy reference only. Do not execute them against the live ledger: their legacy save routine does not preserve the V4 ledger extension and can discard the `v4` section.
 
 V4 uses a new Shamir 2-of-5 key-share set, separate from V3. Initial enrollment requires all five separate physical drives; after enrollment, any two valid V4 drives are required for V4 additions and verification. Replacing one missing drive requires all four survivors and the replacement drive. Drives are recognized by persistent DriveID plus physical/volume identity, not by a remembered drive letter.
 
@@ -142,7 +142,7 @@ V4 preserves the legacy top-level `files` and `pair_ciphers` maps and appends ne
 
 The script copies file bytes unchanged; its two-drive key is used for HMAC integrity/authenticity checks, not for encrypting file contents. Never commit local `NOZUKO_V4` share folders, `nzk_keys.bin`, drive credentials, or recovery material.
 
-The source has been statically reviewed, but it has not been executed against the architect's actual Windows machine or drives. Do not report it as runtime-tested until reproducible PowerShell 5.1 execution evidence exists.
+The 4.0.1 fix has been statically reviewed, but it has not been executed against the architect's actual Windows machine or drives. Do not report it as runtime-tested until reproducible PowerShell 5.1 execution evidence exists.
 
 Push protection and dependency/code scanning reduce risk but cannot guarantee that every secret or vulnerability will be detected. Keep private operational data outside this public repository.
 

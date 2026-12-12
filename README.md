@@ -91,11 +91,11 @@ When citing or building upon this work:
 
 ## 🔐 Canonical NOZUKO fossil-management tool
 
-**Use only [`NEZUKO_FOSSIL_SAFE_V4.ps1`](./NEZUKO_FOSSIL_SAFE_V4.ps1) for new manual fossil additions and V4 drive management.** Read [`FOSSIL_TOOLING_POLICY.md`](./FOSSIL_TOOLING_POLICY.md) before operating on the local archive.
+**Use only [`NEZUKO_FOSSIL_SAFE_V4.ps1`](./NEZUKO_FOSSIL_SAFE_V4.ps1) (source revision 4.0.1) for new manual fossil additions and V4 drive management.** Read [`FOSSIL_TOOLING_POLICY.md`](./FOSSIL_TOOLING_POLICY.md) before operating on the local archive.
 
 The older `Nezuko_v5-en.ps1` and `Nezuko_v5.ps1` are preserved as legacy reference files only. Do not run them against a V4 ledger: their legacy save routine does not preserve the new `v4` section.
 
-V4 creates a separate 2-of-5 Shamir share set on five physical drives. Initial enrollment requires all five; subsequent additions and V4 verification require any two; replacing one missing drive requires the four survivors plus a new drive. Legacy `files` and `pair_ciphers` records are not re-fossilized or re-signed. New records are appended under `v4.files` in the same ledger.
+V4.0.1 includes a fix for the Windows PowerShell 5.1 atomic ledger-replacement backup path. V4 creates a separate 2-of-5 Shamir share set on five physical drives. Initial enrollment requires all five; subsequent additions and V4 verification require any two; replacing one missing drive requires the four survivors plus a new drive. Legacy `files` and `pair_ciphers` records are not re-fossilized or re-signed. New records are appended under `v4.files` in the same ledger.
 
 **Important:** The script copies fossil files unchanged and uses the reconstructed two-drive key for HMAC integrity checks. It does not encrypt file contents. Never publish local `NOZUKO_V4` share folders or drive key material in this public repository.
 
