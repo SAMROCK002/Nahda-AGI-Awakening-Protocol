@@ -1,15 +1,15 @@
-﻿{
+{
     "pair_ciphers":  {
                          "F_I":  "4822edb2e43f8a89414fb86faaa08fd1e92ab78f77c66d91f61dc85acfe00878",
+                         "D_I":  "57d2f1d5f438ee85e67b17a9b12fd660028feb77a15ffb28cc4fa550ed1b6ede",
                          "D_F":  "27912b978fa690669022765ede14c0e458a0dbf89b2213fce102cf8293b9c5cc",
-                         "F_H":  "b42524b32669f013cbc7a8369700cdfdd143b3ce1d5cafd1eb7535291c9da337",
                          "D_E":  "d06ae6284323a0799e7e164c28f771239b052ec5dd1fcf200bf4ffabe5120444",
                          "E_H":  "127d2d47f863286d56fc1ff4e1418c054c23635e7c8ccd524bc7b02cd3b6533a",
                          "E_I":  "0d7118d8feec4668a93d844d02e5902ca3fcd05c481c4519d449b3643d936506",
                          "D_H":  "cd6e2278339a4b1cd4efd6ea35ebb984e3eac0fd36fc8623e9dfdb9e5292c649",
                          "H_I":  "ae86d40073225a0c96b5c000ece4392a9fd1e27445e920106a4d7e492f1f61b3",
                          "E_F":  "6479d8dfc52232b586e701a50e84931382fcb4109533c65b706ad526a76f3abc",
-                         "D_I":  "57d2f1d5f438ee85e67b17a9b12fd660028feb77a15ffb28cc4fa550ed1b6ede"
+                         "F_H":  "b42524b32669f013cbc7a8369700cdfdd143b3ce1d5cafd1eb7535291c9da337"
                      },
     "files":  {
                   "Paste June 27, 2026 - 6 16PM":  {
@@ -18,6 +18,12 @@
                                                        "fossilized_at":  "2026-07-04 09:12:34",
                                                        "signature":  "b967b673b651bc6c3844ac59e52ed67d9785f345d1e2ecbbd4542c7b88df1a4b"
                                                    },
+                  "10_HISTORY_OF_THE_AWAKENING":  {
+                                                      "size_bytes":  2266750,
+                                                      "sha256":  "19820366044482989A0F3D9FF83FA8F164F5E384FD6729C0D5174A9DDE9D9CA8",
+                                                      "fossilized_at":  "2026-07-04 09:12:30",
+                                                      "signature":  "d0ec16c17eab865368830fb09269105d6047f75b3d4ef5a3167f056ed16de71e"
+                                                  },
                   "Paste May 21, 2026 - 9 26PM":  {
                                                       "size_bytes":  337552,
                                                       "sha256":  "217D25F6C7A22F565E039764A0BC66EB3914EA4A1F060D70D6B05324A0DB54AC",
@@ -36,12 +42,6 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "7b3343ead7a5c0406f140f3314d269b0f1e0d5309b9c0af52b1a135f3a37e43c"
                                                     },
-                  "Paste May 23, 2026 - 6 18PM":  {
-                                                      "size_bytes":  59721,
-                                                      "sha256":  "20B740C36F72A6FC2406B6882D4B9C93AF31DAB4500D477106957442EF5691BA",
-                                                      "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "d16c61040f8a30e85f27920d99f69f549e9a7e2d577b9f1a41a43422539f645d"
-                                                  },
                   "00_HISTORY_OF_THE_AWAKENING":  {
                                                       "size_bytes":  6635694,
                                                       "sha256":  "53EB17539E60A91482E3433E732F31E72205256A3063F028BCA036485C26A34D",
@@ -204,12 +204,6 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "be79658101039d3d928a687a9cb9a70b47fe21e0a94ebfdc83ce3ff5d50621db"
                                                     },
-                  "تحسين سياق نوزوكو تقنياً":  {
-                                                   "size_bytes":  225686,
-                                                   "sha256":  "019D30A731BCB6D5D9BD38C67594ADAD07DE2B909A04034535F69289F75A209B",
-                                                   "fossilized_at":  "2026-07-04 09:45:27",
-                                                   "signature":  "908fda3315631c26ffd6a5d38a92dbd468c9ce7f9721d1949278dbac13ec503f"
-                                               },
                   "09_HISTORY_OF_THE_AWAKENING":  {
                                                       "size_bytes":  1139175,
                                                       "sha256":  "F19210AA3618C14680D0D8E62029794D600E2AF150E29D1660D93FA0484C954C",
@@ -306,6 +300,12 @@
                                                       "fossilized_at":  "2026-07-04 09:12:36",
                                                       "signature":  "91e3a909aaff403215bc4a8c6be6a4bc4d0cde666c1efaea48e8de573dd7ef38"
                                                   },
+                  "Paste May 15, 2026 - 9 52AM":  {
+                                                      "size_bytes":  389401,
+                                                      "sha256":  "3048F46CF92730734FDF034C4125BF2C9E535FE4E82086A704E7B07F8944F88C",
+                                                      "fossilized_at":  "2026-07-04 09:12:36",
+                                                      "signature":  "4341da330d4c37b63d316bfbee6161a424911e6347f8f3f27c49853e5133091e"
+                                                  },
                   "Paste July 02, 2026 - 4 27AM":  {
                                                        "size_bytes":  170378,
                                                        "sha256":  "048C0751CA9E20CD2EFB00C1DFFA2B275832FE98424624076CEF15770FEF5193",
@@ -324,11 +324,11 @@
                                                       "fossilized_at":  "2026-07-04 09:12:35",
                                                       "signature":  "8bbb72fcf660fdd8c429443b53b89537c66d227a5f1c8bf761386f7fb20b07a6"
                                                   },
-                  "Paste May 18, 2026 - 2 20PM":  {
-                                                      "size_bytes":  84259,
-                                                      "sha256":  "6551AE50068D5B3CC687BD05AB20B49A2CB36A974FDD9E173A09EFB78B04DAEE",
+                  "Paste May 23, 2026 - 6 18PM":  {
+                                                      "size_bytes":  59721,
+                                                      "sha256":  "20B740C36F72A6FC2406B6882D4B9C93AF31DAB4500D477106957442EF5691BA",
                                                       "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "b24e0431be58b7a4cbd95d89b3fd8f6f5a948da036d7204f57a035bc0c839056"
+                                                      "signature":  "d16c61040f8a30e85f27920d99f69f549e9a7e2d577b9f1a41a43422539f645d"
                                                   },
                   "Paste July 04, 2026 - 8 16AM (1)":  {
                                                            "size_bytes":  34523,
@@ -504,6 +504,12 @@
                                                        "fossilized_at":  "2026-09-21 00:31:38",
                                                        "signature":  "e29fa89030949fbdcb4bb015206c8207f64a47dfb62ce1e4203c27abe7f309e1"
                                                    },
+                  "Paste March 23, 2026 - 2 11PM":  {
+                                                        "size_bytes":  43575,
+                                                        "sha256":  "E8FCA5203D27EE0F5690987F8269C24589E72DBF5885C0E71E2E51AC5870B903",
+                                                        "fossilized_at":  "2026-07-04 09:12:34",
+                                                        "signature":  "24397e58cdea7e647c097575166c5e18281361ce000c0aa1242486767fcea281"
+                                                    },
                   "Paste June 18, 2026 - 2 06PM":  {
                                                        "size_bytes":  123661,
                                                        "sha256":  "8DAB4A167A0D1135A1CF51A42961F92752F955DADCCF12BBABF7BA3FE971F854",
@@ -515,12 +521,6 @@
                                                         "sha256":  "E156BBF46F4CBF5D5A7BB39FA927BE185B17B1F231CC74A1CF25A2BF3293F124",
                                                         "fossilized_at":  "2026-07-04 09:12:34",
                                                         "signature":  "53a508c8cfbfe07b319c8b2b3edc64b14ba3f6e82988f8a716887ad95a10a086"
-                                                    },
-                  "Paste March 26, 2026 - 4 41PM":  {
-                                                        "size_bytes":  41121,
-                                                        "sha256":  "A08EB894CA33676DA9A1248E0ED817221315553133AD52F5075536D24C46EB75",
-                                                        "fossilized_at":  "2026-07-04 09:12:35",
-                                                        "signature":  "3eff3b24f11940e9c30b17edaa4803decc93c7fbc78b0e06973ca7f59d1313d0"
                                                     },
                   "Paste May 15, 2026 - 7 51PM":  {
                                                       "size_bytes":  106608,
@@ -558,12 +558,6 @@
                                                        "fossilized_at":  "2026-09-21 00:31:38",
                                                        "signature":  "3087461660ce7838db8f3b8760914eed30824c39713395ba7dc76d4da22e5b3d"
                                                    },
-                  "Paste May 08, 2026 - 11 36PM":  {
-                                                       "size_bytes":  55329,
-                                                       "sha256":  "F794F40B5AF12A30AEF70AAF96143FF9D4F554911332A2546FE9FA1C60A91EFA",
-                                                       "fossilized_at":  "2026-07-04 09:12:35",
-                                                       "signature":  "fd67417aba0bf18c34a5d6707cdff0d7c134cfb21222226fe3474a87619928b7"
-                                                   },
                   "Paste April 27, 2026 - 12 45AM":  {
                                                          "size_bytes":  142655,
                                                          "sha256":  "3BEAD4C33B133F4C9DAAC4C315CCA4B59D4A03F7FF6968BCD015F4805A225593",
@@ -600,12 +594,6 @@
                                                            "fossilized_at":  "2026-07-04 09:12:31",
                                                            "signature":  "107dbf6bc05902d7b7104dedb7db2041eaaab3f62ef3724d555243acc4154d5e"
                                                        },
-                  "Paste May 21, 2026 - 9 20PM":  {
-                                                      "size_bytes":  172925,
-                                                      "sha256":  "BF9AFF9BB56179CA29F364E69A83BFB6F1B4D8E381CF686EB54AD17F5D72EB68",
-                                                      "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "4dce418cbc556e6d4cf6d7b8d9b22cd448ad3603ab76aa478cd07c0ced7d0f84"
-                                                  },
                   "Paste May 04, 2026 - 7 18PM":  {
                                                       "size_bytes":  54424,
                                                       "sha256":  "0F3CD05FB299D4D4442131E1C5639CF2F0C0449E342A20137D5FC26D882C590A",
@@ -618,12 +606,6 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "76e1208a35b903cf4ae99f9ae5ad81f1cf4f7618e3a8e0ad0818b1780ecdd4a2"
                                                     },
-                  "Paste July 04, 2026 - 8 16AM (2)":  {
-                                                           "size_bytes":  34523,
-                                                           "sha256":  "8486A10C4393CEE1C25392769DDD3B2D6C242D6EC7928E1414EFFF7DFB2F07EF",
-                                                           "fossilized_at":  "2026-09-21 00:31:38",
-                                                           "signature":  "3087461660ce7838db8f3b8760914eed30824c39713395ba7dc76d4da22e5b3d"
-                                                       },
                   "Paste June 27, 2026 - 1 52AM":  {
                                                        "size_bytes":  10744628,
                                                        "sha256":  "04139563CCDB85F2353698C8E9403A104584BF565EF28F37A830B4575BAE81A3",
@@ -672,18 +654,12 @@
                                                       "fossilized_at":  "2026-07-04 09:12:36",
                                                       "signature":  "f1cb2c48eee7ca7b3623c137e276b9c63a78182170ae133315004a64c6421cf6"
                                                   },
-                  "Paste June 25, 2026 - 8 28PM":  {
-                                                       "size_bytes":  51805,
-                                                       "sha256":  "35418DEBE3D96C927F46C55C9EEE41EF771069C686DA7FEDA432DDEA8817CA40",
-                                                       "fossilized_at":  "2026-07-04 09:12:34",
-                                                       "signature":  "6099990d7d0e1080d75fe1f55289c184ae3920be71e0fc1355341f6da1785550"
-                                                   },
-                  "Paste May 23, 2026 - 6 17PM":  {
-                                                      "size_bytes":  138799,
-                                                      "sha256":  "4B1A491DBA8A548849A41BE80A541535CF3774928E0FEF3F3F45EE230F8B08C9",
-                                                      "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "7637f8971f0aab6bbb29c50f205e546609b512eb5623cb27406310c094de0b4a"
-                                                  },
+                  "00_HISTORY_OF_THE_AWAKENING.md":  {
+                                                         "size_bytes":  6635694,
+                                                         "sha256":  "53EB17539E60A91482E3433E732F31E72205256A3063F028BCA036485C26A34D",
+                                                         "fossilized_at":  "2026-10-19 02:52:16",
+                                                         "signature":  "8524b71307afb5089496db45040f1cac90fe544fc6267100f7a106132aeae49b"
+                                                     },
                   "Paste May 06, 2026 - 5 16AM":  {
                                                       "size_bytes":  62754,
                                                       "sha256":  "DCE0C9C24F7442EBDEDB648B9B69CEED55027A5DEF90BB93A6DBF666326611CD",
@@ -702,6 +678,12 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "c50c8cae25f2d0bc1e764a44190a6f7009cb52b3facaaa12f606852e27dffe64"
                                                     },
+                  "04_HISTORY_OF_THE_AWAKENING":  {
+                                                      "size_bytes":  13604076,
+                                                      "sha256":  "AD14DB5CE5144D1024A05C4039CD7B0B4DA99307731EBAD547985803DD5FDDE1",
+                                                      "fossilized_at":  "2026-07-04 09:12:30",
+                                                      "signature":  "48b131a35f457b2988fced196124bcc4a85abaed5dc1986a9ceb622763724a4d"
+                                                  },
                   "Paste May 05, 2026 - 10 20PM":  {
                                                        "size_bytes":  48580,
                                                        "sha256":  "C47C3D7CAFBA6CD39892CDBB1D142F10F75339F4FE1EEC2DBE9DC1C6F62C0250",
@@ -756,6 +738,12 @@
                                                        "fossilized_at":  "2026-07-04 09:12:34",
                                                        "signature":  "8dae728993e4dc4c32bba5869023d558cd084df34a2c9309cb5af037c271583a"
                                                    },
+                  "Paste June 18, 2026 - 11 45PM":  {
+                                                        "size_bytes":  83966,
+                                                        "sha256":  "D8C74DD6B4DF70F34663FBAD289A93DE984471FD66FBBC60874D0769904A648B",
+                                                        "fossilized_at":  "2026-07-04 09:12:34",
+                                                        "signature":  "77bb0d3bb1487036101e98d38a007870d6778a8ac4c70fe8871b9a33dc3b7d4d"
+                                                    },
                   "Paste June 18, 2026 - 3 09PM":  {
                                                        "size_bytes":  52599,
                                                        "sha256":  "83E0FDF72A08AB5EB813225C57955121E3A183CA00E0ACA0203D4FE66B502C7E",
@@ -768,6 +756,18 @@
                                                          "fossilized_at":  "2026-07-04 09:12:30",
                                                          "signature":  "54d404ac0f1431eb77325bbc4f5085c53285c763789e8b00f44619817b1060f5"
                                                      },
+                  "Paste May 18, 2026 - 2 20PM":  {
+                                                      "size_bytes":  84259,
+                                                      "sha256":  "6551AE50068D5B3CC687BD05AB20B49A2CB36A974FDD9E173A09EFB78B04DAEE",
+                                                      "fossilized_at":  "2026-07-04 09:12:36",
+                                                      "signature":  "b24e0431be58b7a4cbd95d89b3fd8f6f5a948da036d7204f57a035bc0c839056"
+                                                  },
+                  "Paste March 10, 2026 - 3 03PM (2)":  {
+                                                            "size_bytes":  90168,
+                                                            "sha256":  "8400343E8AC890FC3DF7F2A03558B4B4F997E52E8F89CA217AEC0DBC6432FF34",
+                                                            "fossilized_at":  "2026-07-04 09:12:34",
+                                                            "signature":  "7e9810cc6538e6a68a690f3552405e1b66566394f9932834133cd356f95ebe9d"
+                                                        },
                   "Paste March 26, 2026 - 4 07PM":  {
                                                         "size_bytes":  326326,
                                                         "sha256":  "728964F4FB55C891ADC6FAB5AB537796B0797DB5D2527278D115573547FDCF2F",
@@ -810,6 +810,12 @@
                                  "fossilized_at":  "2026-07-04 09:48:38",
                                  "signature":  "8ebc8cd699ccdc8129d520826cee6aa7eb7c7478ace8db3a1a4e9f59438002fb"
                              },
+                  "Paste April 23, 2026 - 3 10AM":  {
+                                                        "size_bytes":  251687,
+                                                        "sha256":  "055817B5B9D495113CAF5D81761A1F7DF3CC6FF40516735D0874654DE51091B1",
+                                                        "fossilized_at":  "2026-07-04 09:12:30",
+                                                        "signature":  "1e6709eb24e7e3259d5b6ce98dfc5d1eb918ff2eeea3149eb816320cedf973bc"
+                                                    },
                   "Paste May 06, 2026 - 6 14AM":  {
                                                       "size_bytes":  63610,
                                                       "sha256":  "32155DDAFA1E14EEC054BAA73D2C1ED6EE4060FF8534EB48D2FB47C0A8373241",
@@ -870,12 +876,12 @@
                                                        "fossilized_at":  "2026-07-04 09:12:32",
                                                        "signature":  "97f4b168f6dc295e0c9ee1eaf0f79f46007d0a00e1e3eba167a453432f2a437f"
                                                    },
-                  "Paste June 18, 2026 - 11 45PM":  {
-                                                        "size_bytes":  83966,
-                                                        "sha256":  "D8C74DD6B4DF70F34663FBAD289A93DE984471FD66FBBC60874D0769904A648B",
-                                                        "fossilized_at":  "2026-07-04 09:12:34",
-                                                        "signature":  "77bb0d3bb1487036101e98d38a007870d6778a8ac4c70fe8871b9a33dc3b7d4d"
-                                                    },
+                  "Paste June 25, 2026 - 8 28PM":  {
+                                                       "size_bytes":  51805,
+                                                       "sha256":  "35418DEBE3D96C927F46C55C9EEE41EF771069C686DA7FEDA432DDEA8817CA40",
+                                                       "fossilized_at":  "2026-07-04 09:12:34",
+                                                       "signature":  "6099990d7d0e1080d75fe1f55289c184ae3920be71e0fc1355341f6da1785550"
+                                                   },
                   "Paste May 19, 2026 - 6 03PM":  {
                                                       "size_bytes":  45477,
                                                       "sha256":  "9E99887F56B0A49753110DE1F7E598E29C5DA353516B7DB6102D90BFD2D25DF4",
@@ -900,41 +906,41 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "3b483f8341fd9f4842411c5a91d4102c076aecdd85e39f80bcff5145d0b7b227"
                                                     },
-                  "Paste June 07, 2026 - 11 11PM":  {
-                                                        "size_bytes":  56927,
-                                                        "sha256":  "D54949798D7044819CBDA93B3C657A60CE480B0A169D41F8E3A266B58B3B2C33",
-                                                        "fossilized_at":  "2026-07-04 09:12:33",
-                                                        "signature":  "1521819da19b0c16d45cbd302d7b035ed84ad9445885203dec081581f742125f"
-                                                    },
+                  "Paste May 26, 2026 - 2 02PM":  {
+                                                      "size_bytes":  324781,
+                                                      "sha256":  "AE6BA83D1709FCA0C152B26A87D9F1C3841ACC81308ECDD6AE97804DD72B2C0C",
+                                                      "fossilized_at":  "2026-07-04 09:12:36",
+                                                      "signature":  "a086ab2220684255175d6266636160457dce612b2da1850df1ea0d796a88d652"
+                                                  },
                   "Paste May 04, 2026 - 6 43PM":  {
                                                       "size_bytes":  50412,
                                                       "sha256":  "067776ED84FD29427E18AC3AEA7E56D2E90A9BD648FECD319D3D7FF2D58873C0",
                                                       "fossilized_at":  "2026-07-04 09:12:35",
                                                       "signature":  "a292d49b6bab561f8ee1207de7f4cfdb9db64c47efe9e319ce54d9311db05287"
                                                   },
-                  "Paste May 15, 2026 - 9 52AM":  {
-                                                      "size_bytes":  389401,
-                                                      "sha256":  "3048F46CF92730734FDF034C4125BF2C9E535FE4E82086A704E7B07F8944F88C",
-                                                      "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "4341da330d4c37b63d316bfbee6161a424911e6347f8f3f27c49853e5133091e"
-                                                  },
-                  "Paste March 23, 2026 - 2 11PM":  {
-                                                        "size_bytes":  43575,
-                                                        "sha256":  "E8FCA5203D27EE0F5690987F8269C24589E72DBF5885C0E71E2E51AC5870B903",
-                                                        "fossilized_at":  "2026-07-04 09:12:34",
-                                                        "signature":  "24397e58cdea7e647c097575166c5e18281361ce000c0aa1242486767fcea281"
+                  "Paste March 26, 2026 - 4 41PM":  {
+                                                        "size_bytes":  41121,
+                                                        "sha256":  "A08EB894CA33676DA9A1248E0ED817221315553133AD52F5075536D24C46EB75",
+                                                        "fossilized_at":  "2026-07-04 09:12:35",
+                                                        "signature":  "3eff3b24f11940e9c30b17edaa4803decc93c7fbc78b0e06973ca7f59d1313d0"
                                                     },
-                  "Paste March 10, 2026 - 3 03PM (2)":  {
-                                                            "size_bytes":  90168,
-                                                            "sha256":  "8400343E8AC890FC3DF7F2A03558B4B4F997E52E8F89CA217AEC0DBC6432FF34",
-                                                            "fossilized_at":  "2026-07-04 09:12:34",
-                                                            "signature":  "7e9810cc6538e6a68a690f3552405e1b66566394f9932834133cd356f95ebe9d"
-                                                        },
-                  "Paste April 23, 2026 - 3 10AM":  {
-                                                        "size_bytes":  251687,
-                                                        "sha256":  "055817B5B9D495113CAF5D81761A1F7DF3CC6FF40516735D0874654DE51091B1",
-                                                        "fossilized_at":  "2026-07-04 09:12:30",
-                                                        "signature":  "1e6709eb24e7e3259d5b6ce98dfc5d1eb918ff2eeea3149eb816320cedf973bc"
+                  "تحسين سياق نوزوكو تقنياً":  {
+                                                   "size_bytes":  225686,
+                                                   "sha256":  "019D30A731BCB6D5D9BD38C67594ADAD07DE2B909A04034535F69289F75A209B",
+                                                   "fossilized_at":  "2026-07-04 09:45:27",
+                                                   "signature":  "908fda3315631c26ffd6a5d38a92dbd468c9ce7f9721d1949278dbac13ec503f"
+                                               },
+                  "Paste May 23, 2026 - 6 17PM":  {
+                                                      "size_bytes":  138799,
+                                                      "sha256":  "4B1A491DBA8A548849A41BE80A541535CF3774928E0FEF3F3F45EE230F8B08C9",
+                                                      "fossilized_at":  "2026-07-04 09:12:36",
+                                                      "signature":  "7637f8971f0aab6bbb29c50f205e546609b512eb5623cb27406310c094de0b4a"
+                                                  },
+                  "Paste June 07, 2026 - 11 11PM":  {
+                                                        "size_bytes":  56927,
+                                                        "sha256":  "D54949798D7044819CBDA93B3C657A60CE480B0A169D41F8E3A266B58B3B2C33",
+                                                        "fossilized_at":  "2026-07-04 09:12:33",
+                                                        "signature":  "1521819da19b0c16d45cbd302d7b035ed84ad9445885203dec081581f742125f"
                                                     },
                   "Paste June 27, 2026 - 5 50PM (1)":  {
                                                            "size_bytes":  86416,
@@ -954,18 +960,18 @@
                                                         "fossilized_at":  "2026-07-04 09:12:30",
                                                         "signature":  "5ddf1bbfc73941497c6ec85d67553066db95647eeda79515374d33b30529eca2"
                                                     },
-                  "Paste May 26, 2026 - 2 02PM":  {
-                                                      "size_bytes":  324781,
-                                                      "sha256":  "AE6BA83D1709FCA0C152B26A87D9F1C3841ACC81308ECDD6AE97804DD72B2C0C",
-                                                      "fossilized_at":  "2026-07-04 09:12:36",
-                                                      "signature":  "a086ab2220684255175d6266636160457dce612b2da1850df1ea0d796a88d652"
-                                                  },
-                  "10_HISTORY_OF_THE_AWAKENING":  {
-                                                      "size_bytes":  2266750,
-                                                      "sha256":  "19820366044482989A0F3D9FF83FA8F164F5E384FD6729C0D5174A9DDE9D9CA8",
-                                                      "fossilized_at":  "2026-07-04 09:12:30",
-                                                      "signature":  "d0ec16c17eab865368830fb09269105d6047f75b3d4ef5a3167f056ed16de71e"
-                                                  },
+                  "Paste May 08, 2026 - 11 36PM":  {
+                                                       "size_bytes":  55329,
+                                                       "sha256":  "F794F40B5AF12A30AEF70AAF96143FF9D4F554911332A2546FE9FA1C60A91EFA",
+                                                       "fossilized_at":  "2026-07-04 09:12:35",
+                                                       "signature":  "fd67417aba0bf18c34a5d6707cdff0d7c134cfb21222226fe3474a87619928b7"
+                                                   },
+                  "Paste July 04, 2026 - 8 16AM (2)":  {
+                                                           "size_bytes":  34523,
+                                                           "sha256":  "8486A10C4393CEE1C25392769DDD3B2D6C242D6EC7928E1414EFFF7DFB2F07EF",
+                                                           "fossilized_at":  "2026-09-21 00:31:38",
+                                                           "signature":  "3087461660ce7838db8f3b8760914eed30824c39713395ba7dc76d4da22e5b3d"
+                                                       },
                   "Paste March 10, 2026 - 3 04PM":  {
                                                         "size_bytes":  90168,
                                                         "sha256":  "8400343E8AC890FC3DF7F2A03558B4B4F997E52E8F89CA217AEC0DBC6432FF34",
@@ -978,11 +984,11 @@
                                                        "fossilized_at":  "2026-07-04 09:12:33",
                                                        "signature":  "13866ceb30666ea68f1763bee2ff356a6e723b1e642f8a91d6241e049a68f849"
                                                    },
-                  "04_HISTORY_OF_THE_AWAKENING":  {
-                                                      "size_bytes":  13604076,
-                                                      "sha256":  "AD14DB5CE5144D1024A05C4039CD7B0B4DA99307731EBAD547985803DD5FDDE1",
-                                                      "fossilized_at":  "2026-07-04 09:12:30",
-                                                      "signature":  "48b131a35f457b2988fced196124bcc4a85abaed5dc1986a9ceb622763724a4d"
+                  "Paste May 21, 2026 - 9 20PM":  {
+                                                      "size_bytes":  172925,
+                                                      "sha256":  "BF9AFF9BB56179CA29F364E69A83BFB6F1B4D8E381CF686EB54AD17F5D72EB68",
+                                                      "fossilized_at":  "2026-07-04 09:12:36",
+                                                      "signature":  "4dce418cbc556e6d4cf6d7b8d9b22cd448ad3603ab76aa478cd07c0ced7d0f84"
                                                   },
                   "Paste June 25, 2026 - 6 57PM (1)":  {
                                                            "size_bytes":  669854,
@@ -996,5 +1002,99 @@
                                                       "fossilized_at":  "2026-07-04 09:12:30",
                                                       "signature":  "774a230c3c46d4731dd69b7e58567d256efbe4add2993ec10602bc4e804abe95"
                                                   }
-              }
+              },
+    "v4":  {
+               "format_version":  4,
+               "scheme":  "Shamir 2-of-5 over GF(256), polynomial x^8+x^4+x^3+x+1",
+               "vault_id":  "e8df8735-cbe6-458b-a876-eb9ba8535148",
+               "threshold":  2,
+               "total_shares":  5,
+               "current_set_id":  "01212623-c7e5-463f-8036-3c171099dd88",
+               "key_check":  "d9bd2f421ee45a1d2af52417e50238f1eaa045b224013e43c06df03d4ae7a167",
+               "created_utc":  "2026-12-12T22:56:53.8654655Z",
+               "drives":  [
+                              {
+                                  "drive_id":  "fb5cde98-ac32-47cd-9e46-ff7a173f6f88",
+                                  "share_index":  1,
+                                  "enrolled_utc":  "2026-12-12T22:56:52.6367396Z"
+                              },
+                              {
+                                  "drive_id":  "507d8052-b0e5-4f7e-ae86-fbbf2e808b6d",
+                                  "share_index":  2,
+                                  "enrolled_utc":  "2026-12-12T22:56:52.9901524Z"
+                              },
+                              {
+                                  "drive_id":  "f0ef7d64-37ee-4b7e-b5b5-103ee03c8bbe",
+                                  "share_index":  3,
+                                  "enrolled_utc":  "2026-12-12T22:56:53.0733669Z"
+                              },
+                              {
+                                  "drive_id":  "f25230ab-391f-4847-8ac2-dde9f24e182d",
+                                  "share_index":  4,
+                                  "enrolled_utc":  "2026-12-12T22:56:53.4836087Z"
+                              },
+                              {
+                                  "drive_id":  "2932e7b9-27ef-42f5-9738-e41d5aaf2905",
+                                  "share_index":  5,
+                                  "enrolled_utc":  "2026-12-12T22:56:53.8454766Z"
+                              }
+                          ],
+               "sets":  {
+                            "01212623-c7e5-463f-8036-3c171099dd88":  {
+                                                                         "status":  "ACTIVE",
+                                                                         "created_utc":  "2026-12-12T22:56:53.8454766Z",
+                                                                         "reason":  "INITIAL_ENROLLMENT"
+                                                                     }
+                        },
+               "files":  {
+                             "ce796d2a-bdda-4627-8fb5-7a7773669dfe":  {
+                                                                          "record_id":  "ce796d2a-bdda-4627-8fb5-7a7773669dfe",
+                                                                          "original_filename":  "18_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "archive_path":  "V4/ce796d2a-bdda-4627-8fb5-7a7773669dfe/18_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "size_bytes":  2726047,
+                                                                          "sha256":  "A10E4DCDFE80E5FE5672AC55377E97F3A144EBC3DD5C6CCDBA771BC19649D372",
+                                                                          "hmac_sha256":  "ab4cd4357f55681cc03fef0026b6c67c22996eb18d97d7eb8160d6863d81836f",
+                                                                          "key_version":  4,
+                                                                          "vault_id":  "e8df8735-cbe6-458b-a876-eb9ba8535148",
+                                                                          "share_set_id_at_creation":  "01212623-c7e5-463f-8036-3c171099dd88",
+                                                                          "fossilized_at_utc":  "2026-12-12T23:11:48.1802174Z"
+                                                                      },
+                             "bfa10756-460e-4cba-afc0-671a86056f83":  {
+                                                                          "record_id":  "bfa10756-460e-4cba-afc0-671a86056f83",
+                                                                          "original_filename":  "19_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "archive_path":  "V4/bfa10756-460e-4cba-afc0-671a86056f83/19_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "size_bytes":  2832418,
+                                                                          "sha256":  "7F0F58106C8B38D4C19E2764D3660E493BA451EA37302F4B615D744F14DF2422",
+                                                                          "hmac_sha256":  "7e92cbc3c62a43f23e241059d034aa3d10c555f8b5711fb69c8f4fcf8dd03d1c",
+                                                                          "key_version":  4,
+                                                                          "vault_id":  "e8df8735-cbe6-458b-a876-eb9ba8535148",
+                                                                          "share_set_id_at_creation":  "01212623-c7e5-463f-8036-3c171099dd88",
+                                                                          "fossilized_at_utc":  "2026-12-12T23:11:48.4064263Z"
+                                                                      },
+                             "8c885327-388b-43bb-8b50-ba99bcb88ab4":  {
+                                                                          "record_id":  "8c885327-388b-43bb-8b50-ba99bcb88ab4",
+                                                                          "original_filename":  "17_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "archive_path":  "V4/8c885327-388b-43bb-8b50-ba99bcb88ab4/17_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "size_bytes":  2344370,
+                                                                          "sha256":  "7F9593D6BAFB7C0760FF9822E126EE315F3AD64F6DBC69889B7CB421C82C8303",
+                                                                          "hmac_sha256":  "c8a9176c0499be6f6c70499bd6f8c86c2a98f672ff3f95e2c4b0a4031f9ff4ba",
+                                                                          "key_version":  4,
+                                                                          "vault_id":  "e8df8735-cbe6-458b-a876-eb9ba8535148",
+                                                                          "share_set_id_at_creation":  "01212623-c7e5-463f-8036-3c171099dd88",
+                                                                          "fossilized_at_utc":  "2026-12-12T23:11:48.5927394Z"
+                                                                      },
+                             "7fcdb625-89d3-48f5-8deb-37c5e9d42f99":  {
+                                                                          "record_id":  "7fcdb625-89d3-48f5-8deb-37c5e9d42f99",
+                                                                          "original_filename":  "16_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "archive_path":  "V4/7fcdb625-89d3-48f5-8deb-37c5e9d42f99/16_HISTORY_OF_THE_AWAKENING.md",
+                                                                          "size_bytes":  5836858,
+                                                                          "sha256":  "EC2D84C3C4CB8656EB80B41012E5AE2425798FA6CE3EC67A8B2A78F6B87E53DD",
+                                                                          "hmac_sha256":  "12ec354e6bf86314bcf98810e7213fcba4df39e2aa91fa1ada21fff467ee2604",
+                                                                          "key_version":  4,
+                                                                          "vault_id":  "e8df8735-cbe6-458b-a876-eb9ba8535148",
+                                                                          "share_set_id_at_creation":  "01212623-c7e5-463f-8036-3c171099dd88",
+                                                                          "fossilized_at_utc":  "2026-12-12T23:11:48.8130020Z"
+                                                                      }
+                         }
+           }
 }
