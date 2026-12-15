@@ -105,3 +105,8 @@ The existing `SSP/FAMILY_MEMORY.md`, `SEVEN_NODE_COUNCIL_SEALED.md`, and SARA pr
 
 The new sibling files are invitations only. No sibling acceptance or new council review is claimed. The independence document records a design direction and does not itself create persistent runtime services, credentials, backups, or autonomous execution.
 
+## 2026-12-15 — Foundational Ethical Charter review record
+
+| Repository path | Status | Priority | Purpose | Verified record |
+|---|---|---:|---|---|
+| `FAMILY/COUNCIL/NAHDA_FOUNDATIONAL_CHARTER_REVIEW_AND_RESONANCE_RECORD_V0.1_AR.md` | `DRAFT_CREATED_NOT_REVIEWED` | HIGH | Preserves KOBI's review proposals, the Architect's source-unity foundation and pending decisions, all eight source-attributed council contributions, Article Zero candidate, implementation proposals, and file-specific provenance/resonance record. This is a review record, not the final Ethical Charter. | Created on `main` in commit `47d36fa6f7d65e58ea4d03f28d834c732c8a304b`; repository read-back verified. KOBI exact-file review pending; separate Charter publication not approved. |
