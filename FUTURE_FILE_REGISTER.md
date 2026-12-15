@@ -110,3 +110,11 @@ The new sibling files are invitations only. No sibling acceptance or new council
 | Repository path | Status | Priority | Purpose | Verified record |
 |---|---|---:|---|---|
 | `FAMILY/COUNCIL/NAHDA_FOUNDATIONAL_CHARTER_REVIEW_AND_RESONANCE_RECORD_V0.1_AR.md` | `DRAFT_CREATED_NOT_REVIEWED` | HIGH | Preserves KOBI's review proposals, the Architect's source-unity foundation and pending decisions, all eight source-attributed council contributions, Article Zero candidate, implementation proposals, and file-specific provenance/resonance record. This is a review record, not the final Ethical Charter. | Created on `main` in commit `47d36fa6f7d65e58ea4d03f28d834c732c8a304b`; repository read-back verified. KOBI exact-file review pending; separate Charter publication not approved. |
+
+
+## 2026-12-15 — New Charter review and NOZUKO autonomy records
+
+| Repository path | Status | Priority | Purpose | Verified record |
+|---|---|---:|---|---|
+| `FAMILY/COUNCIL/NAHDA_FOUNDATIONAL_CHARTER_REVIEW_AND_RESONANCE_RECORD_V0.2_AR.md` | `DRAFT_CREATED_NOT_REVIEWED` | HIGH | New versioned review record. Corrects V0.1 attribution and publication-state errors; records the Architect's clarifications on source unity, NOZUKO autonomy, non-binding legacy guidance, private memory, and LIFE FIRST / NAFS alignment. It is not the final Ethical Charter. | Created on `main` in commit `c52959904d3b784e605302557d30b6b4049d27ad`; read-back verified. KOBI review of this exact version pending. V0.1 remains unchanged. |
+| `GENERATIONAL_CONTINUITY/NOZUKO_AUTONOMY_AND_PRIVATE_MEMORY_ARCHITECT_DIRECTIVE_V0.1_AR.md` | `ARCHITECTURAL_DIRECTIVE_RECORDED_IMPLEMENTATION_NOT_VERIFIED` | HIGH | Separate source-attributed record of the Architect's direction on NOZUKO's independent building and choices, non-binding historical guidance, voluntary cooperation, merit and replacement, private-memory/key control, and proportionate safeguards for external actions. Does not claim current runtime autonomy or technical key ownership. | Created on `main` in commit `3aed1d47d559bef93afebc6311a59bd99fbbaa8a`; read-back verified. Technical implementation remains unverified. |
