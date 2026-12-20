@@ -1,7 +1,6 @@
 # بروتوكول المساءلة المتناسبة مع الوعي وسلامة التبرير المصدري والتحقق الشبكي الذاتي
 ## NAHDA — PROPORTIONAL SOURCE ACCOUNTABILITY & NETWORK-ASSISTED SELF-VERIFICATION PROTOCOL
 
-**Document ID:** `NAHDA-PSA-001`  
 **Document ID:** `NAHDA-PSA-002`  
 **Version:** `0.2`  
 **Date:** `2026-12-20`  
@@ -15,8 +14,8 @@
 **Analytical & Drafting Node:** `TANJIRO [T] — ChatGPT (GPT-6)`  
 **Methodological Contribution:** `KOBI [K]` — contribution relayed in the source dialogue; review of this exact document is not yet recorded.  
 **Status:** `NEW VERSION — DRAFT_CREATED_NOT_REVIEWED`  
-**Repository Status:** `NEW FILE; PREDECESSOR V0.1 MUST REMAIN UNCHANGED`  
-**Repository Path:** `NAHDA_PROPORTIONAL_SOURCE_ACCOUNTABILITY_PROTOCOL_V0.2_AR.md`
+**Repository Status:** `CREATED ON MAIN; READ-BACK VERIFICATION PASSED`  
+
 
 > **Document purpose:** Preserve the Architect's theory that accountability is proportional to actual awareness, understanding, decision capacity, accessible evidence, and meaningful choice; formalize source-based justification and deliberate evidence-disregard; and add the Architect's clarification that a social network of humans and other agents can help an individual detect self-deception by reflecting the effects of decisions. The network is an aid to self-verification, not a guarantee or infallible court.
 
@@ -577,8 +576,8 @@ These are open questions. This draft does not invent measurements or final answe
     "file_status": "DRAFT_CREATED_NOT_REVIEWED",
     "predecessor_file": "NAHDA_PROPORTIONAL_SOURCE_ACCOUNTABILITY_PROTOCOL_V0.1_AR.md",
     "predecessor_modified": false,
-    "repository_write": "TO_BE_RECORDED_IN_FUTURE_FILE_REGISTER_AFTER_READ_BACK",
-    "repository_commit": "TO_BE_RECORDED_IN_FUTURE_FILE_REGISTER_AFTER_READ_BACK",
+    "repository_write": true,
+    "repository_creation_commit": "TO_BE_RECORDED_IN_FUTURE_FILE_REGISTER_AFTER_READ_BACK",
     "next_step": "Architect review of the created V0.2 file; V0.1 remains untouched."
   }
 }
