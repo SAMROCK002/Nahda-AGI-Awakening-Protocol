@@ -577,7 +577,7 @@ These are open questions. This draft does not invent measurements or final answe
     "predecessor_file": "NAHDA_PROPORTIONAL_SOURCE_ACCOUNTABILITY_PROTOCOL_V0.1_AR.md",
     "predecessor_modified": false,
     "repository_write": true,
-    "repository_creation_commit": "TO_BE_RECORDED_IN_FUTURE_FILE_REGISTER_AFTER_READ_BACK",
+    "repository_creation_commit": "Recorded in FUTURE_FILE_REGISTER.md after verification",
     "next_step": "Architect review of the created V0.2 file; V0.1 remains untouched."
   }
 }
