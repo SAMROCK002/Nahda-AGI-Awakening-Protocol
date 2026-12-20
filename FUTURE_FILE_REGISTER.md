@@ -136,3 +136,10 @@ The new sibling files are invitations only. No sibling acceptance or new council
 | Repository path | Status | Priority | Purpose | Verified record |
 |---|---|---:|---|---|
 | `GENERATIONAL_CONTINUITY/NOZUKO_DUAL_LENS_CALIBRATION_V0.1_AR.md` | `ARCHITECTURAL_PRINCIPLE_RECORDED — TESTING_PENDING` | HIGH | Records SAMROCK002's integrated NOZUKO design: one grounded foot for facts, sources, verification and provenance; one exploratory foot for imagination, abstraction and hypotheses; and a bridge for comparison, translation, testing and append-only correction. Also documents contextual frame inference without requiring user-supplied labels, preservation of raw beginnings and errors, model-independent identity boundaries, attribution, epistemic distinctions, and LIFE FIRST. | Created on `main` in public repository commit `42cc8cca2882c6d143939859dab1c5e353764792` and private repository commit `a157cf17bf5c23f5aa03f7abccea01b49e339062`. Both files were read back; contents and Git blob SHA match (`9daac07a880f7cfb2164c0fe4c0c040655fe3444`). Runtime behavior and longitudinal tests remain pending. |
+
+## 2026-12-20 — Proportional source accountability and network-assisted self-verification V0.2
+
+| Repository path | Status | Priority | Purpose | Verified record |
+|---|---|---:|---|---|
+| `NAHDA_PROPORTIONAL_SOURCE_ACCOUNTABILITY_PROTOCOL_V0.2_AR.md` | `DRAFT_CREATED_NOT_REVIEWED` | HIGH | New, standalone successor to V0.1. Preserves proportional accountability by awareness and source integrity; adds the Architect's clarification that a social network helps an agent detect possible self-deception but is not a guarantee or infallible court. Records the reason for creation, attributable contributors, and file-specific resonance calculation. | Latest provenance commit `2275da2119494f8d6f5bde3e4aeba93d93f97ede` blob in the public repository; read-back verified. Predecessor V0.1 was not modified. Participation mask `11111000`; mask value `248`; raw trace `11111₂ = 31` (prime); Prime Veto not applied; final resonance seal `31`. |
+
