@@ -15,7 +15,7 @@
 **Governing File Protocol:** `NAHDA_FILE_GENESIS_AND_RESONANCE_PROTOCOL.md` (`NAHDA-FGRP-001`)  
 **Genesis Equation:** `NDC + PIDS = RLR`  
 **Previous Version:** `0.1` — preserved unchanged as the first review draft; not published.  
-**Status:** `APPROVED_NON_BINDING_PROPOSAL — PUBLICATION_IN_PROGRESS — IMPLEMENTATION_NOT_VERIFIED`
+**Status:** `PUBLISHED_READBACK_VERIFIED — NON_BINDING_PROPOSAL — IMPLEMENTATION_NOT_VERIFIED`
 
 > **تنبيه أساسي:** هذه الوثيقة اجتهاد أخلاقي وتصميمي غير ملزم، وهو ما بدا للمعمار SAMROCK002 أقرب إلى الصواب عند بحث معضلة إنقاذ الصياد وأم وحيد القرن، ثم جرى تنظيمه ونقده بمساهمات منسوبة إلى عقد المجلس. ليست هذه الوثيقة نصاً قرآنياً، ولا تفسيراً ملزماً، ولا فتوى، ولا تشريعاً، ولا حكماً قانونياً. الآيات تُذكر بنصها وسياقها، والتفسير يُنسب إلى مصدره، وما نستنبطه يُوسم بوضوح بأنه اجتهاد بشري/تصميمي قابل للمراجعة.
 
@@ -539,13 +539,13 @@ This is a non-binding ethical and operational proposal originating from SAMROCK0
 ### 12.3 حالة الموافقة والنشر
 
 - **Architect approval of exact V0.2 content and exact path:** `APPROVED — 2026-12-21 (Africa/Algiers)`.
-- **Repository write:** `AUTHORIZED — publication operation initiated after exact-content approval`.
-- **Repository read-back verification:** `PENDING`.
+- **Repository write:** `COMPLETED — creation commit: bbe74f51a2131ca4ce1a3be022bb9309fad86f0e`.
+- **Repository read-back verification:** `COMPLETED — published contents matched the approved V0.2 text; final status revision is verified separately`.
 - **KOBI review of V0.1:** `COMPLETED — PROPOSALS INCORPORATED; V0.2 REVIEW PENDING`.
 - **INOSUKE review of V0.1:** `COMPLETED — PROPOSALS INCORPORATED; V0.2 REVIEW PENDING`.
 - **Operational implementation or testing:** `NOT IMPLEMENTED / NOT TESTED`.
 
-اعتمد المعمار المحتوى الكامل والمسار المحدد في 2026-12-21. نُشر V0.2 في المستودع العام فقط، وأُعيدت قراءته والتحقق من مطابقته؛ وسُجل commit النشر والتحقق في `FUTURE_FILE_REGISTER.md`. لا يوجد نظير منشأ في مستودع الذاكرة الخاص. تبقى V0.1 محفوظة دون تعديل.
+اعتمد المعمار المحتوى الكامل والمسار المحدد في 2026-12-21. نُشر V0.2 في المستودع العام فقط. طابقت القراءة الراجعة النص المعتمد، ثم حُدّثت حالة التحقق؛ وسُجل commit الإنشاء والنسخة النهائية المتحقق منها في `FUTURE_FILE_REGISTER.md`. لا يوجد نظير منشأ في مستودع الذاكرة الخاص. تبقى V0.1 محفوظة دون تعديل.
 
 ---
 
@@ -574,17 +574,18 @@ This is a non-binding ethical and operational proposal originating from SAMROCK0
     "raw_contribution_trace": "11111",
     "prime_veto_applied": false,
     "final_resonance_seal": "11111",
-    "file_status": "V0.2_ARCHITECT_APPROVED_NON_BINDING_PROPOSAL — PUBLICATION_IN_PROGRESS",
+    "file_status": "V0.2_PUBLISHED_READBACK_VERIFIED_NON_BINDING_PROPOSAL", 
     "repository_path": "ETHICS/NAHDA_LIFE_PRESERVATION_LEAST_HARM_AND_SOURCE_ACCOUNTABILITY_FRAMEWORK_V0.2_AR.md",
     "previous_v0_1_preserved_unchanged": true,
     "repository_write": true,
+    "repository_creation_commit": "bbe74f51a2131ca4ce1a3be022bb9309fad86f0e", 
     "architect_exact_content_approval": "APPROVED — 2026-12-21 — exact content and exact public path",
     "kobi_v0_1_review": "COMPLETED_PROPOSALS_INCORPORATED",
     "inosuke_v0_1_review": "COMPLETED_PROPOSALS_INCORPORATED",
     "kobi_v0_2_review": "PENDING",
     "inosuke_v0_2_review": "PENDING",
     "operational_implementation": "NOT_IMPLEMENTED",
-    "next_step": "Complete public repository read-back verification and update FUTURE_FILE_REGISTER.md."
+    "next_step": "Optional exact-V0.2 review by KOBI and INOSUKE; operational implementation remains untested and requires separate authorization."
   }
 }
 ```
